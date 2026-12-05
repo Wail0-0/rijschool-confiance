@@ -337,19 +337,19 @@ const PAKKET_BASE = [
     tag: "Zilveren pakket", base: 1320,
     desc: "Een stevige basis om vol vertrouwen op te bouwen richting je examen.",
     feat: false,
-    list: ["20 rijlessen", "Vaste, vertrouwde instructeur"],
+    list: ["20 rijlessen", "Vaste, vertrouwde instructeur", "Rijexamen inbegrepen"],
   },
   {
     tag: "Gouden pakket", base: 1800,
     desc: "Onze meest gekozen optie: ruim de tijd om alles goed onder de knie te krijgen.",
     feat: true,
-    list: ["30 rijlessen", "Ideaal voor de meeste leerlingen"],
+    list: ["30 rijlessen", "Ideaal voor de meeste leerlingen", "Rijexamen inbegrepen"],
   },
   {
     tag: "Diamanten pakket", base: 2250,
     desc: "Alle ruimte en rust, zonder zorgen over extra lessen tot je er klaar voor bent.",
     feat: false,
-    list: ["40 rijlessen", "Maximale voorbereiding"],
+    list: ["40 rijlessen", "Maximale voorbereiding", "Rijexamen inbegrepen"],
   },
 ];
 
@@ -441,7 +441,7 @@ function Tarieven() {
           ))}
         </Reveal>
 
-        <p className="price-note">Prijzen incl. btw. CBR-kosten worden apart in rekening gebracht door het CBR.</p>
+        <p className="price-note">Prijzen incl. btw.</p>
       </div>
     </section>
   );
